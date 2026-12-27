@@ -1,0 +1,536 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AungWorld — Android Developer · Maker of EvenVolume</title>
+  <meta name="description" content="Portfolio of AungWorld, an Android developer building focused, privacy-first apps. Meet EvenVolume — steady TV volume for Android TV and Google TV, with no ads and no internet permission.">
+  <meta name="author" content="AungWorld">
+  <meta name="theme-color" content="#060b14">
+  <link rel="canonical" href="https://aungworld.github.io/">
+
+  <!-- Icons & manifest -->
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="assets/img/favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+  <link rel="manifest" href="site.webmanifest">
+
+  <!-- Social sharing -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="AungWorld · Portfolio">
+  <meta property="og:url" content="https://aungworld.github.io/">
+  <meta property="og:title" content="AungWorld — Small apps. Big focus.">
+  <meta property="og:description" content="Android developer building focused, privacy-first apps. Featured: EvenVolume — steady TV volume for Android TV & Google TV.">
+  <meta property="og:image" content="https://aungworld.github.io/assets/img/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="AungWorld portfolio card showing EvenVolume running on a TV">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="AungWorld — Small apps. Big focus.">
+  <meta name="twitter:description" content="Android developer building focused, privacy-first apps. Featured: EvenVolume — steady TV volume for Android TV & Google TV.">
+  <meta name="twitter:image" content="https://aungworld.github.io/assets/img/og-image.png">
+
+  <link rel="preload" as="image" href="assets/img/screen-global.png" fetchpriority="high">
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <script>document.documentElement.classList.add('js');</script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "@id": "https://aungworld.github.io/#website",
+        "url": "https://aungworld.github.io/",
+        "name": "AungWorld · Portfolio",
+        "description": "Portfolio of AungWorld, an Android developer building focused, privacy-first apps.",
+        "inLanguage": "en"
+      },
+      {
+        "@type": "Person",
+        "@id": "https://aungworld.github.io/#person",
+        "name": "AungWorld",
+        "url": "https://aungworld.github.io/",
+        "image": "https://aungworld.github.io/assets/img/avatar.jpg",
+        "jobTitle": "Android Developer",
+        "sameAs": ["https://github.com/AungWorld"]
+      },
+      {
+        "@type": "SoftwareApplication",
+        "name": "EvenVolume",
+        "softwareVersion": "1.0.1",
+        "operatingSystem": "Android 9+ (Android TV / Google TV)",
+        "applicationCategory": "MultimediaApplication",
+        "description": "Evens out sudden loudness changes on Android TV and Google TV using Android's built-in DynamicsProcessing audio effect. No ads, no internet permission.",
+        "downloadUrl": "https://github.com/AungWorld/EvenVolume/releases/download/v1.0.1/EvenVolume-1.0.1.apk",
+        "codeRepository": "https://github.com/AungWorld/EvenVolume",
+        "license": "https://opensource.org/licenses/MIT",
+        "fileSize": "772KB",
+        "screenshot": "https://aungworld.github.io/assets/img/screen-global.png",
+        "author": { "@id": "https://aungworld.github.io/#person" },
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+      }
+    ]
+  }
+  </script>
+</head>
+<body id="top">
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- SVG icon sprite -->
+  <svg xmlns="http://www.w3.org/2000/svg" class="svg-sprite" aria-hidden="true" focusable="false">
+    <symbol id="i-arrow-right" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+    <symbol id="i-arrow-down" viewBox="0 0 24 24"><path d="M12 5v14M6 13l6 6 6-6"/></symbol>
+    <symbol id="i-external" viewBox="0 0 24 24"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><path d="M15 3h6v6"/><path d="M10 14 21 3"/></symbol>
+    <symbol id="i-download" viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m7 10 5 5 5-5"/><path d="M12 15V3"/></symbol>
+    <symbol id="i-github" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56v-2.17c-3.2.7-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.03 1.76 2.69 1.25 3.35.96.1-.75.4-1.25.72-1.54-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.28 1.18-3.09-.12-.29-.51-1.46.11-3.05 0 0 .96-.31 3.15 1.18a10.9 10.9 0 0 1 5.74 0c2.18-1.49 3.14-1.18 3.14-1.18.63 1.59.24 2.76.12 3.05.74.81 1.18 1.83 1.18 3.09 0 4.41-2.69 5.38-5.26 5.67.41.36.78 1.06.78 2.14v3.17c0 .31.21.68.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
+    <symbol id="i-chevron-left" viewBox="0 0 24 24"><path d="m15 18-6-6 6-6"/></symbol>
+    <symbol id="i-chevron-right" viewBox="0 0 24 24"><path d="m9 18 6-6-6-6"/></symbol>
+    <symbol id="i-lock" viewBox="0 0 24 24"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></symbol>
+    <symbol id="i-tv" viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="13" rx="2"/><path d="M8 21h8M12 18v3"/></symbol>
+    <symbol id="i-layers" viewBox="0 0 24 24"><path d="m12 2 9 5-9 5-9-5 9-5Z"/><path d="m3 12 9 5 9-5"/><path d="m3 17 9 5 9-5"/></symbol>
+    <symbol id="i-activity" viewBox="0 0 24 24"><path d="M3 12h4l2.5-7 4.5 14 2.5-7h4.5"/></symbol>
+    <symbol id="i-sliders" viewBox="0 0 24 24"><path d="M4 6h10M18 6h2M4 12h2M10 12h10M4 18h7M15 18h5"/><circle cx="16" cy="6" r="2"/><circle cx="8" cy="12" r="2"/><circle cx="13" cy="18" r="2"/></symbol>
+    <symbol id="i-remote" viewBox="0 0 24 24"><rect x="7" y="2" width="10" height="20" rx="3"/><circle cx="12" cy="7.5" r="1.4"/><path d="M9.5 12h5M9.5 15h5M9.5 18h3"/></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10Z"/><path d="m9 12 2 2 4-4"/></symbol>
+    <symbol id="i-refresh" viewBox="0 0 24 24"><path d="M21 12a9 9 0 1 1-2.64-6.36"/><path d="M21 3v6h-6"/></symbol>
+    <symbol id="i-zoom" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3M11 8v6M8 11h6"/></symbol>
+    <symbol id="i-spark" viewBox="0 0 24 24"><path d="m12 3 1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9L12 3Z"/><path d="m19 15 .9 2.1L22 18l-2.1.9L19 21l-.9-2.1L16 18l2.1-.9L19 15Z"/></symbol>
+  </svg>
+
+  <div class="bg-grid" aria-hidden="true"></div>
+
+  <header class="site-header" id="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="#top" aria-label="AungWorld — back to top">
+        <svg class="brand-mark" viewBox="0 0 38 38" aria-hidden="true">
+          <rect x="0.5" y="0.5" width="37" height="37" rx="10.5" fill="none" stroke="rgba(140,195,255,.28)"/>
+          <g>
+            <rect x="7.4" y="14.6" width="3.2" height="8.8" rx="1.6" fill="#58b8f6"/>
+            <rect x="12.9" y="11.4" width="3.2" height="15.2" rx="1.6" fill="#86d1fb"/>
+            <rect x="18.4" y="7.2" width="3.2" height="23.6" rx="1.6" fill="#f2fbff"/>
+            <rect x="23.9" y="12.0" width="3.2" height="14.0" rx="1.6" fill="#86d1fb"/>
+            <rect x="29.4" y="15.0" width="3.2" height="8.0" rx="1.6" fill="#58b8f6"/>
+          </g>
+        </svg>
+        <span>AungWorld</span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu">
+        <svg class="icon icon-menu"><use href="#i-menu"/></svg>
+        <svg class="icon icon-close"><use href="#i-close"/></svg>
+      </button>
+
+      <nav class="site-nav" id="site-nav" aria-label="Primary">
+        <a href="#work">Work</a>
+        <a href="#screenshots">Screenshots</a>
+        <a href="#features">Features</a>
+        <a href="#inside">Under the hood</a>
+        <a href="#about">About</a>
+        <a class="nav-cta" href="https://github.com/AungWorld" target="_blank" rel="noopener">
+          <svg class="icon"><use href="#i-github"/></svg> GitHub
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ───────────────────────── HERO ───────────────────────── -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="pulse-dot" aria-hidden="true"></span> Android developer · Portfolio</p>
+          <h1 id="hero-title">Small apps.<br><span class="grad">Big focus.</span></h1>
+          <p class="lede">
+            Hi, I'm <strong>AungWorld</strong> — I build focused, privacy-first Android apps.
+            My first public release, <strong>EvenVolume</strong>, keeps your TV's volume steady
+            without ads, accounts or an internet permission.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#work">
+              Meet EvenVolume <svg class="icon"><use href="#i-arrow-down"/></svg>
+            </a>
+            <a class="btn btn-ghost" href="https://github.com/AungWorld" target="_blank" rel="noopener">
+              <svg class="icon"><use href="#i-github"/></svg> View GitHub
+            </a>
+          </div>
+          <dl class="hero-stats" aria-label="Quick facts">
+            <div><dt>Shipped</dt><dd>1 app</dd></div>
+            <div><dt>Trackers</dt><dd>Zero</dd></div>
+            <div><dt>APK size</dt><dd>772 KB</dd></div>
+            <div><dt>Licence</dt><dd>MIT</dd></div>
+          </dl>
+        </div>
+
+        <div class="hero-visual">
+          <div class="tv-scene">
+            <div class="tv-frame">
+              <div class="tv-screen">
+                <img src="assets/img/screen-global.png" width="1920" height="1080" fetchpriority="high"
+                     alt="EvenVolume running on a Philips Google TV: processing On, Medium level selected, Active · All apps in global output mode">
+              </div>
+              <span class="tv-led" aria-hidden="true"></span>
+            </div>
+            <div class="tv-stand" aria-hidden="true"><span class="tv-base"></span></div>
+
+            <div class="float-chip chip-status">
+              <span class="dot" aria-hidden="true"></span> Active · All apps
+            </div>
+            <a class="float-chip chip-app" href="https://github.com/AungWorld/EvenVolume" target="_blank" rel="noopener" aria-label="EvenVolume on GitHub">
+              <img src="assets/img/evenvolume-icon.png" width="192" height="192" alt="">
+              <span><strong>EvenVolume</strong><small>v1.0.1 · 772 KB</small></span>
+            </a>
+            <div class="float-chip chip-privacy">
+              <svg class="icon"><use href="#i-lock"/></svg> No <code>INTERNET</code> permission
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="wrap">
+        <ul class="highlights" aria-label="Highlights">
+          <li><span class="dot cyan" aria-hidden="true"></span> Kotlin &amp; platform APIs</li>
+          <li><span class="dot green" aria-hidden="true"></span> Android TV + Google TV</li>
+          <li><span class="dot cyan" aria-hidden="true"></span> Global output + per-app fallback</li>
+          <li><span class="dot green" aria-hidden="true"></span> 0 ads, 0 trackers</li>
+          <li><span class="dot cyan" aria-hidden="true"></span> Under 1 MB</li>
+          <li><span class="dot green" aria-hidden="true"></span> Open source · MIT</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ───────────────────────── WORK ───────────────────────── -->
+    <section class="section" id="work" aria-labelledby="work-title">
+      <div class="wrap">
+        <header class="section-head reveal">
+          <p class="eyebrow">01 · Featured project</p>
+          <h2 id="work-title">EvenVolume</h2>
+          <p>Steady TV volume for Android TV &amp; Google TV — explosions, adverts and loud music come down, quiet dialogue comes up a little, and sudden peaks are caught by a limiter.</p>
+        </header>
+
+        <article class="feature-card reveal">
+          <a class="feature-thumb" href="https://github.com/AungWorld/EvenVolume/releases/latest" target="_blank" rel="noopener" aria-label="Open the latest EvenVolume release">
+            <img src="assets/img/thumb-evenvolume.jpg"
+                 srcset="assets/img/thumb-evenvolume-640.jpg 640w, assets/img/thumb-evenvolume.jpg 1280w"
+                 sizes="(max-width: 980px) 100vw, 58vw"
+                 width="1280" height="720" loading="lazy" decoding="async"
+                 alt="EvenVolume thumbnail: title card with a TV showing the app in global output mode, plus Kotlin, Android 9+ and MIT badges">
+            <span class="feature-thumb-cta">Latest release <svg class="icon"><use href="#i-external"/></svg></span>
+            <span class="feature-thumb-caption"><span class="dot" aria-hidden="true"></span> Verified on a real Android 14 TV</span>
+          </a>
+
+          <div class="feature-body">
+            <div class="feature-title-row">
+              <img src="assets/img/evenvolume-icon.png" width="192" height="192" loading="lazy" alt="EvenVolume app icon">
+              <div>
+                <h3>EvenVolume</h3>
+                <p class="feature-sub">Android TV &amp; Google TV · v1.0.1</p>
+              </div>
+            </div>
+            <p>EvenVolume evens out loudness jumps using Android's built-in <code>DynamicsProcessing</code> audio effect — no root, no accounts, no ads and no network access.</p>
+            <ul class="check-list">
+              <li>One global effect on the TV's main mixer (session 0), with an automatic per-app fallback if the firmware refuses it.</li>
+              <li>Three presets tuned for built-in TV speakers, with a remote-friendly screen that always shows what is really running.</li>
+              <li>Foreground service that remembers your setting and restarts after a TV reboot.</li>
+            </ul>
+            <div class="feature-meta">
+              <div><span>APK size</span><strong>772 KB</strong></div>
+              <div><span>Requires</span><strong>Android 9+</strong></div>
+              <div><span>Price</span><strong>Free · MIT</strong></div>
+            </div>
+            <div class="feature-actions">
+              <a class="btn btn-primary" href="https://github.com/AungWorld/EvenVolume/releases/download/v1.0.1/EvenVolume-1.0.1.apk">
+                <svg class="icon"><use href="#i-download"/></svg> Download APK
+              </a>
+              <a class="btn btn-ghost" href="https://github.com/AungWorld/EvenVolume" target="_blank" rel="noopener">
+                <svg class="icon"><use href="#i-github"/></svg> Source
+              </a>
+              <a class="btn btn-text" href="https://github.com/AungWorld/EvenVolume#readme" target="_blank" rel="noopener">
+                Read the docs <svg class="icon"><use href="#i-arrow-right"/></svg>
+              </a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ───────────────────────── SCREENSHOTS ───────────────────────── -->
+    <section class="section section-tight" id="screenshots" aria-labelledby="shots-title">
+      <div class="wrap">
+        <header class="section-head split reveal">
+          <div>
+            <p class="eyebrow">02 · Screenshots</p>
+            <h2 id="shots-title">A closer look</h2>
+            <p>One screen, designed for a TV remote. Click any screenshot to enlarge it.</p>
+          </div>
+        </header>
+
+        <div class="shots-grid">
+          <button class="shot reveal" type="button"
+                  data-full="assets/img/screen-global.png"
+                  data-tag="tag-green" data-tag-label="Verified on a real TV"
+                  data-title="Global output · all apps"
+                  data-caption="EvenVolume running on a Philips 65PUT7129/98 (Google TV, Android 14). One system-wide effect on audio session 0 smooths every app using the TV's normal audio path.">
+            <span class="shot-img">
+              <img src="assets/img/screen-global.png" width="1920" height="1080" loading="lazy" decoding="async"
+                   alt="EvenVolume in global output mode: processing On, Medium selected, Active · All apps">
+            </span>
+            <span class="shot-meta">
+              <span class="tag tag-green">Verified on a real TV</span>
+              <strong>Global output</strong>
+              <span class="shot-desc">One effect on the TV's main audio mixer — every app using the normal audio path is smoothed at once.</span>
+            </span>
+          </button>
+
+          <button class="shot reveal" type="button"
+                  data-full="assets/img/screen-perapp.png"
+                  data-tag="tag-blue" data-tag-label="Fallback mode"
+                  data-title="Per-app sessions"
+                  data-caption="If the TV refuses the global effect, EvenVolume attaches a separate effect to each app that announces its audio session, lists the active apps, and is upfront that non-announcing apps cannot be reached.">
+            <span class="shot-img">
+              <img src="assets/img/screen-perapp.png" width="1920" height="1080" loading="lazy" decoding="async"
+                   alt="EvenVolume in per-app fallback mode: Night selected, one active session for YouTube">
+            </span>
+            <span class="shot-meta">
+              <span class="tag tag-blue">Fallback mode</span>
+              <strong>Per-app sessions</strong>
+              <span class="shot-desc">If session 0 is refused, each announcing app gets its own effect — and the screen tells you exactly which ones.</span>
+            </span>
+          </button>
+
+          <button class="shot reveal" type="button"
+                  data-full="assets/img/screen-paused.png"
+                  data-tag="tag-grey" data-tag-label="On/Off with memory"
+                  data-title="Paused, level remembered"
+                  data-caption="Pressing OK on the Processing card pauses audio levelling without forgetting the selected preset. The effect stays attached and disabled, so turning it back on is instant.">
+            <span class="shot-img">
+              <img src="assets/img/screen-paused.png" width="1920" height="1080" loading="lazy" decoding="async"
+                   alt="EvenVolume paused: processing Off, Medium still selected, Paused status pill">
+            </span>
+            <span class="shot-meta">
+              <span class="tag tag-grey">On/Off with memory</span>
+              <strong>Paused, level remembered</strong>
+              <span class="shot-desc">Press OK to pause without losing the chosen level. The effect stays attached, so resuming is instant.</span>
+            </span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ───────────────────────── FEATURES ───────────────────────── -->
+    <section class="section" id="features" aria-labelledby="features-title">
+      <div class="wrap">
+        <header class="section-head reveal">
+          <p class="eyebrow">03 · What makes it different</p>
+          <h2 id="features-title">Built with care, not clutter</h2>
+          <p>Everything in EvenVolume exists for one job: making TV audio comfortable to listen to. No dashboards, no upsells, no hidden behaviour.</p>
+        </header>
+
+        <div class="features-grid">
+          <article class="feature-item spot reveal">
+            <div class="feature-icon"><svg class="icon"><use href="#i-layers"/></svg></div>
+            <h3>Global first, fallback built in</h3>
+            <p>Attaches one effect to Android's main audio mixer (session 0). If a TV firmware refuses it, EvenVolume quietly falls back to per-app audio sessions.</p>
+          </article>
+          <article class="feature-item spot reveal">
+            <div class="feature-icon"><svg class="icon"><use href="#i-activity"/></svg></div>
+            <h3>Honest by default</h3>
+            <p>The status pill and card always tell you whether it is global, per-app, paused or unsupported — never a fake “on” when nothing is being processed.</p>
+          </article>
+          <article class="feature-item spot reveal">
+            <div class="feature-icon"><svg class="icon"><use href="#i-sliders"/></svg></div>
+            <h3>Tuned for TV speakers</h3>
+            <p>A gentle speech lift, a little extra bass trim and three levels — Light, Medium and Night — keep small TV drivers clean instead of thin or shouty.</p>
+          </article>
+          <article class="feature-item spot reveal">
+            <div class="feature-icon"><svg class="icon"><use href="#i-remote"/></svg></div>
+            <h3>Made for the remote</h3>
+            <p>Big cards, clear focus rings and simple D-pad navigation. Press Back and EvenVolume keeps running in the background.</p>
+          </article>
+          <article class="feature-item spot reveal">
+            <div class="feature-icon"><svg class="icon"><use href="#i-shield"/></svg></div>
+            <h3>Private by design</h3>
+            <p>No <code>INTERNET</code>, no <code>RECORD_AUDIO</code>, no ads and no analytics. Only five permissions, all for audio processing, the foreground service, boot restart and its notification.</p>
+          </article>
+          <article class="feature-item spot reveal">
+            <div class="feature-icon"><svg class="icon"><use href="#i-refresh"/></svg></div>
+            <h3>Set it and forget it</h3>
+            <p>Runs as a foreground service, remembers On/Off and the selected level, restarts after reboot and warns when a digital output could bypass processing.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ───────────────────────── UNDER THE HOOD ───────────────────────── -->
+    <section class="section section-tight" id="inside" aria-labelledby="inside-title">
+      <div class="wrap">
+        <header class="section-head reveal">
+          <p class="eyebrow">04 · Under the hood</p>
+          <h2 id="inside-title">Small signal chain. Serious engineering.</h2>
+          <p>EvenVolume is pure Kotlin on Android platform APIs — no AndroidX, no Material, no third-party libraries.</p>
+        </header>
+
+        <div class="inside-grid">
+          <div class="panel reveal">
+            <div class="panel-title">
+              <h3>The signal chain</h3>
+              <span class="mono">DynamicsProcessing</span>
+            </div>
+            <ol class="chain">
+              <li>
+                <span class="chain-num">01</span>
+                <div>
+                  <h4>Input gain</h4>
+                  <p>Unity gain in, so the effect never changes overall loudness on its own.</p>
+                </div>
+              </li>
+              <li>
+                <span class="chain-num">02</span>
+                <div>
+                  <h4>Pre-EQ · 6 bands</h4>
+                  <p>A gentle bass cut and speech lift at 100 Hz, 250 Hz, 1 kHz, 4 kHz, 8 kHz and 20 kHz. Bass is trimmed more as you move from Light to Night.</p>
+                </div>
+              </li>
+              <li>
+                <span class="chain-num">03</span>
+                <div>
+                  <h4>3-band compressor</h4>
+                  <p>Separate bass, mid and high bands (<code>200 Hz</code> / <code>4 kHz</code> crossovers). Bass is squeezed a little harder so explosions are tamed without getting boomy; dialogue lives in the mid band.</p>
+                </div>
+              </li>
+              <li>
+                <span class="chain-num">04</span>
+                <div>
+                  <h4>Linked stereo limiter</h4>
+                  <p>Both channels share one limiter so sudden peaks are caught without shifting the stereo image. Thresholds sit at −1 to −2 dBFS.</p>
+                </div>
+              </li>
+              <li>
+                <span class="chain-num">05</span>
+                <div>
+                  <h4>Even output</h4>
+                  <p>A steady, comfortable result — with a 15-second watchdog that re-attaches the effect if the system ever drops it.</p>
+                </div>
+              </li>
+            </ol>
+          </div>
+
+          <div class="panel reveal">
+            <div class="panel-title">
+              <h3>The three levels</h3>
+              <span class="mono">VolumePreset.kt</span>
+            </div>
+            <div class="levels">
+              <div class="level light">
+                <div class="level-head"><strong>Light</strong><span>Gentle smoothing · news &amp; everyday TV</span></div>
+                <div class="meter" aria-hidden="true"><i></i></div>
+                <div class="level-specs">
+                  <span>Threshold <b>−22 dBFS</b></span>
+                  <span>Ratio <b>2:1</b></span>
+                  <span>Makeup <b>+6 dB</b></span>
+                  <span>Speech <b>+0.8 dB</b></span>
+                </div>
+              </div>
+              <div class="level medium">
+                <div class="level-head"><strong>Medium</strong><span>Balanced default · movies &amp; shows</span></div>
+                <div class="meter" aria-hidden="true"><i></i></div>
+                <div class="level-specs">
+                  <span>Threshold <b>−28 dBFS</b></span>
+                  <span>Ratio <b>3:1</b></span>
+                  <span>Makeup <b>+10.5 dB</b></span>
+                  <span>Speech <b>+1.5 dB</b></span>
+                </div>
+              </div>
+              <div class="level night">
+                <div class="level-head"><strong>Night</strong><span>Strongest calm · late-night viewing</span></div>
+                <div class="meter" aria-hidden="true"><i></i></div>
+                <div class="level-specs">
+                  <span>Threshold <b>−34 dBFS</b></span>
+                  <span>Ratio <b>4.5:1</b></span>
+                  <span>Makeup <b>+15 dB</b></span>
+                  <span>Speech <b>+2.2 dB</b></span>
+                </div>
+              </div>
+            </div>
+
+            <div class="chips" aria-label="Technology stack">
+              <span class="chip">Kotlin</span>
+              <span class="chip">DynamicsProcessing</span>
+              <span class="chip">Foreground Service</span>
+              <span class="chip">AudioEffect sessions</span>
+              <span class="chip">Gradle 8.10</span>
+              <span class="chip">Zero third-party libs</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="facts reveal" aria-label="Project facts">
+          <div class="fact"><strong>&lt; 1 MB</strong><span>APK size</span></div>
+          <div class="fact"><strong>Android 9+</strong><span>API 28 and newer</span></div>
+          <div class="fact"><strong>5</strong><span>permissions, no internet</span></div>
+          <div class="fact"><strong>0</strong><span>lint errors · 0 trackers</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ───────────────────────── ABOUT ───────────────────────── -->
+    <section class="section" id="about" aria-labelledby="about-title">
+      <div class="wrap">
+        <div class="about-card reveal">
+          <div class="avatar">
+            <img src="assets/img/avatar.jpg" width="460" height="460" loading="lazy" decoding="async" alt="AungWorld GitHub avatar — a blue globe with the word AUNG">
+          </div>
+          <div class="about-copy">
+            <p class="eyebrow">05 · About</p>
+            <h2 id="about-title">Hi, I'm AungWorld.</h2>
+            <p>I'm an Android developer who likes taking one small, everyday annoyance and solving it properly. EvenVolume started with a simple one: TV volume jumping between quiet dialogue, loud music and adverts.</p>
+            <p>The result is a tiny, open-source app built with Kotlin and Android's own platform APIs — no clutter, no dark patterns and no unnecessary permissions. It is my first public release, and more focused apps are on the way.</p>
+            <div class="about-links">
+              <a href="https://github.com/AungWorld" target="_blank" rel="noopener"><svg class="icon"><use href="#i-github"/></svg> github.com/AungWorld</a>
+              <a href="https://github.com/AungWorld/EvenVolume" target="_blank" rel="noopener"><svg class="icon"><use href="#i-arrow-right"/></svg> EvenVolume source</a>
+              <a href="https://github.com/AungWorld/EvenVolume/releases/latest" target="_blank" rel="noopener"><svg class="icon"><use href="#i-download"/></svg> Download the APK</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <p>© <span id="year">2026</span> AungWorld. Built with plain HTML, CSS &amp; JavaScript.</p>
+      <div class="footer-links">
+        <a href="#top">Back to top ↑</a>
+        <a href="https://github.com/AungWorld/EvenVolume" target="_blank" rel="noopener">EvenVolume</a>
+        <a href="https://github.com/AungWorld" target="_blank" rel="noopener">GitHub</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Lightbox -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-labelledby="lightbox-title" hidden>
+    <div class="lightbox-backdrop" data-lightbox-close></div>
+    <figure class="lightbox-dialog">
+      <button class="lightbox-close" type="button" data-lightbox-close aria-label="Close enlarged screenshot">
+        <svg class="icon"><use href="#i-close"/></svg>
+      </button>
+      <button class="lightbox-nav prev" type="button" data-lightbox-prev aria-label="Previous screenshot">
+        <svg class="icon"><use href="#i-chevron-left"/></svg>
+      </button>
+      <img id="lightbox-img" src="" alt="" width="1920" height="1080">
+      <button class="lightbox-nav next" type="button" data-lightbox-next aria-label="Next screenshot">
+        <svg class="icon"><use href="#i-chevron-right"/></svg>
+      </button>
+      <figcaption>
+        <span class="tag tag-green" id="lightbox-tag"></span>
+        <strong id="lightbox-title"></strong>
+        <p id="lightbox-caption"></p>
+      </figcaption>
+    </figure>
+  </div>
+
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>
